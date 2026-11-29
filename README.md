@@ -7,11 +7,11 @@ I'm a developer who enjoys building small tools, apps, and writing about tech & 
 ### 📝 最新博文 · Recent Blog Posts
 
 <!-- blog starts -->
+* <a href='https://blog.animesdata.com/articles/834.html' target='_blank'>剩菜才是重头戏</a> - 2026-11-29
 * <a href='https://blog.animesdata.com/articles/832.html' target='_blank'>别再把 SSH 密钥留在硬盘上了</a> - 2026-11-28
 * <a href='https://blog.animesdata.com/articles/831.html' target='_blank'>变得古怪，是成年人最好的破局方式</a> - 2026-11-28
 * <a href='https://blog.animesdata.com/articles/828.html' target='_blank'>把熵增当作常态</a> - 2026-11-26
 * <a href='https://blog.animesdata.com/articles/827.html' target='_blank'>为什么我们不再有趣了</a> - 2026-11-26
-* <a href='https://blog.animesdata.com/articles/825.html' target='_blank'>一个人应该离线到什么程度？</a> - 2026-11-25
 <!-- blog ends -->
 
 ---
