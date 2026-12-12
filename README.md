@@ -7,11 +7,11 @@ I'm a developer who enjoys building small tools, apps, and writing about tech & 
 ### 📝 最新博文 · Recent Blog Posts
 
 <!-- blog starts -->
+* <a href='https://blog.animesdata.com/articles/862.html' target='_blank'>后悔经济</a> - 2026-12-12
 * <a href='https://blog.animesdata.com/articles/860.html' target='_blank'>幸福的代价：横向财富与纵向财富</a> - 2026-12-11
 * <a href='https://blog.animesdata.com/articles/859.html' target='_blank'>七张地图里的英国史</a> - 2026-12-11
 * <a href='https://blog.animesdata.com/articles/857.html' target='_blank'>AI 让我放弃了开发者职业生涯</a> - 2026-12-10
 * <a href='https://blog.animesdata.com/articles/855.html' target='_blank'>如何玩转金钱这场游戏</a> - 2026-12-09
-* <a href='https://blog.animesdata.com/articles/854.html' target='_blank'>如何掌握金钱这场游戏</a> - 2026-12-09
 <!-- blog ends -->
 
 ---
