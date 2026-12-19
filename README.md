@@ -7,11 +7,11 @@ I'm a developer who enjoys building small tools, apps, and writing about tech & 
 ### 📝 最新博文 · Recent Blog Posts
 
 <!-- blog starts -->
+* <a href='https://blog.animesdata.com/articles/878.html' target='_blank'>2026年ACX读者调查结果出炉：AI已成日常，但不少人仍想让它消失</a> - 2026-12-19
 * <a href='https://blog.animesdata.com/articles/876.html' target='_blank'>读 xkcd〈互联网朋友〉有感：为什么我开始怀念那个从未经历过的“旧互联网”</a> - 2026-12-18
 * <a href='https://blog.animesdata.com/articles/873.html' target='_blank'>a16z 前沿团队 2027 年 25 大趋势展望：智能体社会、生物计算与“高达驾驶员”时代</a> - 2026-12-17
 * <a href='https://blog.animesdata.com/articles/871.html' target='_blank'>一位蛋白质折叠专家，想和数学家们聊聊</a> - 2026-12-15
 * <a href='https://blog.animesdata.com/articles/870.html' target='_blank'>为了喝你的血，蚊子究竟能飞多远？</a> - 2026-12-15
-* <a href='https://blog.animesdata.com/articles/868.html' target='_blank'>SQLite 的最后一次纯人类发布</a> - 2026-12-14
 <!-- blog ends -->
 
 ---
