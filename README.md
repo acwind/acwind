@@ -7,11 +7,11 @@ I'm a developer who enjoys building small tools, apps, and writing about tech & 
 ### 📝 最新博文 · Recent Blog Posts
 
 <!-- blog starts -->
+* <a href='https://blog.animesdata.com/articles/889.html' target='_blank'>Claude Code 创始人抛出“软件奇点”：当写代码比想清楚要做什么还快，工作会变成什么样？</a> - 2026-12-25
 * <a href='https://blog.animesdata.com/articles/887.html' target='_blank'>Google 2026 年最实用的 70 个技巧与提示词</a> - 2026-12-24
 * <a href='https://blog.animesdata.com/articles/884.html' target='_blank'>花了近 6000 美元后，我决定彻底告别 Claude</a> - 2026-12-22
 * <a href='https://blog.animesdata.com/articles/882.html' target='_blank'>为什么有些国家的食物更好吃？</a> - 2026-12-21
 * <a href='https://blog.animesdata.com/articles/881.html' target='_blank'>为什么大自然总是“押韵”？</a> - 2026-12-21
-* <a href='https://blog.animesdata.com/articles/878.html' target='_blank'>2026年ACX读者调查结果出炉：AI已成日常，但不少人仍想让它消失</a> - 2026-12-19
 <!-- blog ends -->
 
 ---
